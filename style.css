@@ -1,0 +1,128 @@
+/* Reset básico */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #1C1C24;
+  color: #fff;
+}
+
+/* Glass Morphism */
+.glass-container {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 15px;
+  margin: 15px;
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  justify-content: space-around;
+  width: 90%;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(15px);
+  border-radius: 30px;
+  padding: 10px 0;
+  z-index: 1000;
+}
+
+.nav-icon {
+  font-size: 24px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.nav-icon.active {
+  transform: scale(1.2);
+}
+
+/* Posts */
+.post {
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.post-img {
+  width: 100%;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.post-actions {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+}
+
+.like {
+  font-size: 24px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.animate-like {
+  transform: scale(1.5);
+  color: #ff4b5c;
+}
+
+/* Modais */
+.modal {
+  position: fixed;
+  top:0; left:0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.modal-content {
+  width: 90%;
+  max-width: 400px;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+/* Inputs */
+input, textarea {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+}
+
+textarea {
+  resize: none;
+}
+
+/* Botões */
+button {
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: none;
+  background-color: #fff;
+  color: #1C1C24;
+  font-weight: bold;
+  cursor: pointer;
+  margin-right: 5px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* Feed e Containers */
+.feed-container, .explore-container, .profile-container {
+  padding-bottom: 80px; /* Espaço para navbar */
+}
